@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Me - Josiah Ng Photography</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- header -->
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">
+        <img src="images/icon.png" alt="Josiah Ng Photography Logo" class="icon-image">
+      </div>
+      <h1>Josiah Ng</h1>
+      <p>PHOTOGRAPHY</p>
+    </a>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Me</a>
+      <a href="projects.html">Portfolio</a>
+      <a href="contact.html">Contact Me</a>
+    </nav>
+  </header>
+
+  <!-- conatct -->
+  <section class="contact-section">
+  <div class="contact-info">
+    <h2>Contact Info</h2>
+
+    <div class="info-item">
+      <p>
+        <strong>
+          <a href="mailto:josiahngphotos@gmail.com">Email</a>
+        </strong> - josiahngphotos@gmail.com
+      </p>
+    </div>
+
+    <div class="info-item">
+      <p>
+        <strong>
+          <a href="https://www.instagram.com" target="_blank">
+            Instagram
+          </a>
+        </strong> - @josiahngphotos
+      </p>
+    </div>
+
+    <div class="info-item">
+      <p>
+        <strong>
+          <a href="https://www.facebook.com" target="_blank">
+            Facebook
+          </a>
+        </strong> - @josiahngphotos
+      </p>
+    </div>
+    
+  </div>
+
+    <div class="contact-form-container">
+      <form class="contact-form" id="contactForm" method="POST" action="https://jkorpela.fi/cgi-bin/echo.cgi" novalidate>
+        <div class="form-row">
+          <input type="text" id="firstName" name="firstName" placeholder="First Name" required>
+          <input type="text" id="lastName" name="lastName" placeholder="Last Name" required>
+        </div>
+        <input type="email" id="email" name="email" placeholder="Email Address" required>
+        <input type="tel" id="mobile" name="mobile" placeholder="Mobile Number" pattern="[0-9\s\-\+\(\)]+" required>
+        <input type="date" id="dob" name="dob" placeholder="Date of Birth" required>
+        <textarea id="message" name="message" placeholder="Comments / Feedback" rows="8" required></textarea>
+        <div id="formMessage" class="form-message"></div>
+        <button type="submit" class="btn">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- back to top -->
+  <section class="back-to-top">
+    <a href="#top">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+    </a>
+    <p>back to top</p>
+  </section>
+
+  <!-- footer -->
+  <footer>
+    <div class="footer-content">
+      <a href="index.html" class="footer-logo">
+        <h3>Josiah Ng</h3>
+        <p>PHOTOGRAPHY</p>
+      </a>
+
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="projects.html">Portfolio</a>
+        <a href="contact.html">Contact Me</a>
+      </nav>
+    </div>
+
+    <p class="footer-copyright">© 2026 Josiah Ng. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
